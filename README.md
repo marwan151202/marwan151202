@@ -1,6 +1,6 @@
 # Hi, I'm Marwan Tarek 👋
 
-**Product Owner | AI** · PSPO I · Giza, Egypt
+**Product Owner | AI Software Engineer** · PSPO I · Giza, Egypt
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-marwantarekawad-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marwantarekawad)
 
