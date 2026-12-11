@@ -15,11 +15,11 @@ I'm a Product Owner with a software engineering and AI background. I own **4 liv
 
 | Project | What it does |
 | --- | --- |
-| [**deliver-epic**](https://github.com/Marwannnnnntarek/deliver-epic) | One Claude Code command from requirements and a design to an open pull request: grill → spec → tickets → test-first build with an independent review loop → PR → done report. |
-| [**po-ai-template**](https://github.com/Marwannnnnntarek/po-ai-template) | A Product Owner's workspace for Claude Code: grill an idea into epics and stories, keep one ordered backlog, push to Azure DevOps, and verify acceptance criteria. |
-| [**PO-Automation-Backlog-Generator**](https://github.com/Marwannnnnntarek/PO-Automation-Backlog-Generator) | A Python web app that turns requirements into a Product Backlog document with AI-written epics and user stories. |
-| [**todoapp**](https://github.com/Marwannnnnntarek/todoapp) | A Flutter task app with Firebase auth, BLoC/Cubit and clean architecture. |
-| [**news**](https://github.com/Marwannnnnntarek/news) | A Flutter news app on MVVM, Cubit and Dio. |
+| [**deliver-epic**](https://github.com/marwan151202/deliver-epic) | One Claude Code command from requirements and a design to an open pull request: grill → spec → tickets → test-first build with an independent review loop → PR → done report. |
+| [**po-ai-template**](https://github.com/marwan151202/po-ai-template) | A Product Owner's workspace for Claude Code: grill an idea into epics and stories, keep one ordered backlog, push to Azure DevOps, and verify acceptance criteria. |
+| [**PO-Automation-Backlog-Generator**](https://github.com/marwan151202/PO-Automation-Backlog-Generator) | A Python web app that turns requirements into a Product Backlog document with AI-written epics and user stories. |
+| [**todoapp**](https://github.com/marwan151202/todoapp) | A Flutter task app with Firebase auth, BLoC/Cubit and clean architecture. |
+| [**news**](https://github.com/marwan151202/news) | A Flutter news app on MVVM, Cubit and Dio. |
 
 ## 💼 Experience
 
