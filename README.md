@@ -15,7 +15,7 @@ I'm a Product Owner with a software engineering and AI background. I own **4 liv
 
 | Project | What it does |
 | --- | --- |
-| [**deliver-epic**](https://github.com/marwan151202/deliver-epic) | One Claude Code command from requirements and a design to an open pull request: grill → spec → tickets → test-first build with an independent review loop → PR → done report. |
+| [**product-delivery-loops**](https://github.com/marwan151202/product-delivery-loops) | One Claude Code command from requirements and a design to an open pull request: grill → spec → tickets → test-first build with an independent review loop → PR → done report. |
 
 ## 💼 Experience
 
